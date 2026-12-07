@@ -1,0 +1,118 @@
+{
+    "incident_review": {
+        "action_items": [
+            {
+                "task": "Update retry and backoff config",
+                "owner": "Sophia",
+                "deadline": "tomorrow EOD",
+                "timestamp": "04:10",
+                "evidence": "I’ll update retry and backoff config by tomorrow EOD.",
+                "assignment_status": "Confirmed"
+            },
+            {
+                "task": "Add alerts for missing logs",
+                "owner": "Daniel",
+                "deadline": "Monday",
+                "timestamp": "04:40",
+                "evidence": "I’ll add alerts for missing logs by Monday.",
+                "assignment_status": "Confirmed"
+            },
+            {
+                "task": "Contact the payment vendor about outage credits",
+                "owner": "James",
+                "deadline": "Not specified",
+                "timestamp": "06:00",
+                "evidence": "Okay, I’ll take it, but remind me if I forget.",
+                "assignment_status": "Confirmed"
+            }
+        ]
+    },
+    "product_sync": {
+        "action_items": [
+            {
+                "task": "Draft a rollout one-pager for support and sales",
+                "owner": "Emily",
+                "deadline": "next Friday",
+                "timestamp": "04:30",
+                "evidence": "Emily: I can, but need confirmation from support.",
+                "assignment_status": "Tentative"
+            },
+            {
+                "task": "Review messaging once draft is ready",
+                "owner": "Isabella",
+                "deadline": "Not specified",
+                "timestamp": "05:00",
+                "evidence": "Isabella: I’ll review messaging once draft is ready.",
+                "assignment_status": "Confirmed"
+            },
+            {
+                "task": "Define analytics events",
+                "owner": "Emma",
+                "deadline": "end of week",
+                "timestamp": "06:00",
+                "evidence": "Emma: I can define events if backend fields are known.",
+                "assignment_status": "Tentative"
+            },
+            {
+                "task": "Complete backend endpoint",
+                "owner": "Oliver",
+                "deadline": "the 15th",
+                "timestamp": "06:30",
+                "evidence": "Oliver: Endpoint will be done by the 15th.",
+                "assignment_status": "Confirmed"
+            },
+            {
+                "task": "Do an initial pass of the security review",
+                "owner": "Henry",
+                "deadline": "next week",
+                "timestamp": "08:20",
+                "evidence": "Henry: I’ll do an initial pass next week.",
+                "assignment_status": "Confirmed"
+            }
+        ]
+    },
+    "sprint_planning": {
+        "action_items": [
+            {
+                "task": "Deliver first draft copy",
+                "owner": "Emily",
+                "deadline": "by Friday",
+                "timestamp": "02:15",
+                "evidence": "Emily: I can deliver first draft copy by Friday.",
+                "assignment_status": "Confirmed"
+            },
+            {
+                "task": "Finish backend work including mapping the new API response and feature flag",
+                "owner": "Oliver",
+                "deadline": "by next Tuesday",
+                "timestamp": "03:45",
+                "evidence": "Oliver: I should finish by next Tuesday.",
+                "assignment_status": "Confirmed"
+            },
+            {
+                "task": "Add regression tests for signup",
+                "owner": "Daniel",
+                "deadline": "Not specified",
+                "timestamp": "04:10",
+                "evidence": "Daniel: Once backend is ready, I’ll add regression tests for signup.",
+                "assignment_status": "Confirmed"
+            },
+            {
+                "task": "Define analytics events",
+                "owner": "Emma",
+                "deadline": "Not specified",
+                "timestamp": "07:20",
+                "evidence": "Emma: I can define events, but need confirmation from product.",
+                "assignment_status": "Tentative"
+            },
+            {
+                "task": "Reach out to Charlotte regarding legal approval for consent wording",
+                "owner": "James",
+                "deadline": "today",
+                "timestamp": "08:30",
+                "evidence": "James: I’ll reach out to Charlotte today.",
+                "assignment_status": "Confirmed"
+            }
+        ]
+    }
+}

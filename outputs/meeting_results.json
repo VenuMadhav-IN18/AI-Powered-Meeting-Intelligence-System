@@ -1,0 +1,70 @@
+{
+    "incident_review": {
+        "meeting_name": "Post-Incident Review: Payment Failures",
+        "participants": [
+            "James",
+            "Sophia",
+            "Daniel",
+            "Michael",
+            "Henry",
+            "Emma"
+        ],
+        "main_topics": [
+            "Root cause of payment failures",
+            "Logging service crash and missing alerts",
+            "Action items and ownership assignment",
+            "Security review of retry logic",
+            "Circuit breaker configuration",
+            "Load-testing and backlog items"
+        ],
+        "summary": "The team conducted a post-incident review for yesterday's payment failures. The primary issue was identified as a retry storm following a partial timeout, which exhausted the database connection pool. Additionally, the logging service crashed under load, and there were no alerts set up for missing logs. The team assigned action items to update the retry and backoff configuration, add missing log alerts, and contact the payment vendor regarding outage credits. Other topics discussed included security reviews of the retry logic for abuse risk, keeping the circuit breaker permanently enabled, and backlog items for post-incident metrics and payment worker load-testing."
+    },
+    "product_sync": {
+        "meeting_name": "CSV Export Feature Planning",
+        "participants": [
+            "Emily",
+            "Isabella",
+            "James",
+            "Oliver",
+            "William",
+            "Michael",
+            "Emma",
+            "Daniel",
+            "Henry",
+            "Sophia"
+        ],
+        "main_topics": [
+            "CSV Export Implementation",
+            "Backend and Frontend Development",
+            "Analytics and Usage Tracking",
+            "Rollout and Support Communication",
+            "Security Review and Rate Limiting"
+        ],
+        "summary": "The team discussed the highly requested CSV export feature and agreed to ship a lightweight version behind a feature flag. Oliver confirmed the backend endpoint will be ready by the 15th, and William noted the frontend work is straightforward. Emma and Daniel will handle analytics tracking once backend fields are defined. Emily and Isabella will work on a rollout one-pager for support and sales. Henry agreed to conduct an initial security review next week, while rate limiting and export limits were noted as risks to be monitored. A demo is planned for two weeks."
+    },
+    "sprint_planning": {
+        "meeting_name": "Sprint Planning Kickoff",
+        "participants": [
+            "James",
+            "Michael",
+            "Emily",
+            "William",
+            "Oliver",
+            "Daniel",
+            "Sophia",
+            "Emma",
+            "Isabella",
+            "Charlotte"
+        ],
+        "main_topics": [
+            "Onboarding improvements and sprint scope",
+            "Frontend design and signup copy",
+            "Backend API mapping and feature flags",
+            "Legacy signup flow removal",
+            "Analytics tracking and event definitions",
+            "Legal approval for consent wording",
+            "Support FAQ and release risks"
+        ],
+        "summary": "The team met for a sprint planning kickoff focused on onboarding improvements. Key discussions included finalizing the signup copy by Friday (Emily), completing backend API mapping and feature flags by next Tuesday (Oliver), removing the legacy signup flow, managing API rate limits and analytics event definitions (Emma), obtaining legal approval for consent wording (James), and drafting a support FAQ. Risks related to tight deadlines, dependencies, and potential demo delays were noted, with the target demo scheduled for next Wednesday."
+    }
+}

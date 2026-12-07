@@ -1,0 +1,116 @@
+{
+    "incident_review": {
+        "decisions": [
+            {
+                "decision": "Keep circuit breaker enabled permanently.",
+                "timestamp": "07:30",
+                "evidence": "Sophia: Decision: keep circuit breaker enabled permanently."
+            }
+        ],
+        "risks": [
+            {
+                "risk": "We still don't load-test payment workers.",
+                "impact": "Potential system failures under heavy load or traffic spikes.",
+                "timestamp": "08:50",
+                "evidence": "Daniel: Risk—we still don’t load-test payment workers."
+            }
+        ],
+        "dependencies": [],
+        "open_questions": []
+    },
+    "product_sync": {
+        "decisions": [
+            {
+                "decision": "Ship CSV export behind a feature flag.",
+                "timestamp": "03:15",
+                "evidence": "James: Decision: ship CSV export behind a feature flag."
+            }
+        ],
+        "risks": [
+            {
+                "risk": "Security review needed before enabling flag for all users.",
+                "impact": "Could affect enabling the flag for all users if not completed.",
+                "timestamp": "07:00",
+                "evidence": "Henry: Security review needed before enabling flag for all users."
+            },
+            {
+                "risk": "Export limits / Rate limiting needed.",
+                "impact": "Lack of export limits poses a potential system risk.",
+                "timestamp": "09:40",
+                "evidence": "James: Add as risk for now."
+            }
+        ],
+        "dependencies": [
+            {
+                "task": "Frontend implementation",
+                "depends_on": "API existence",
+                "timestamp": "02:00",
+                "evidence": "William: Frontend is trivial once API exists."
+            },
+            {
+                "task": "Defining analytics events",
+                "depends_on": "Knowing backend fields",
+                "timestamp": "06:00",
+                "evidence": "Emma: I can define events if backend fields are known."
+            }
+        ],
+        "open_questions": []
+    },
+    "sprint_planning": {
+        "decisions": [
+            {
+                "decision": "Remove the legacy signup flow this sprint.",
+                "timestamp": "05:00",
+                "evidence": "James: Decision: we will remove the legacy signup flow this sprint."
+            }
+        ],
+        "risks": [
+            {
+                "risk": "Removing the legacy signup flow might increase load on the new endpoint.",
+                "impact": "API rate limits could affect analytics events.",
+                "timestamp": "05:40",
+                "evidence": "Sophia: That might increase load on the new endpoint. \n[06:05] Oliver: Yes, API rate limits could affect analytics events."
+            },
+            {
+                "risk": "Too many dependencies might delay the demo.",
+                "impact": "Could delay the demo.",
+                "timestamp": "10:10",
+                "evidence": "Michael: Risk: too many dependencies might delay demo."
+            }
+        ],
+        "dependencies": [
+            {
+                "task": "Frontend changes",
+                "depends_on": "Copy finalized early",
+                "timestamp": "01:45",
+                "evidence": "William: Frontend changes are simple if copy is finalized early."
+            },
+            {
+                "task": "Regression tests for signup",
+                "depends_on": "Backend is ready",
+                "timestamp": "04:10",
+                "evidence": "Daniel: Once backend is ready, I’ll add regression tests for signup."
+            },
+            {
+                "task": "Drafting support FAQ",
+                "depends_on": "Copy is finalized",
+                "timestamp": "09:35",
+                "evidence": "Emily: I can help, but only after copy is finalized."
+            }
+        ],
+        "open_questions": [
+            {
+                "question": "Who owns analytics updates?",
+                "timestamp": "07:00",
+                "status": "tentatively assigned, pending product confirmation",
+                "evidence": "James: Who owns analytics updates?\n[07:20] Emma: I can define events, but need confirmation from product.\n[07:45] James: Okay, let’s tentatively assign Emma."
+            },
+            {
+                "question": "Who can draft the short FAQ for support?",
+                "timestamp": "09:20",
+                "status": "partially addressed by Emily conditionally, but not fully finalized",
+                "evidence": "James: Good point—who can draft that?\n[09:35] Emily: I can help, but only after copy is finalized."
+            }
+        ]
+    }
+}
